@@ -1,0 +1,23 @@
+import './css/App.css'
+import Home from "./Pages/Home.jsx"
+import Favorites from "./Pages/Favorites.jsx"
+import { Routes, Route } from "react-router-dom"
+import { MovieProvider } from "./contexts/MovieContext"
+import NavBar from "./components/NavBar.jsx"
+
+function App() {
+  return (
+    <MovieProvider>
+      <NavBar />
+      <main className="main-content">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/favorites" element={<Favorites />} />
+          <Route path="*" element={<h1>Page Not Found</h1>} />
+        </Routes>
+      </main>
+    </MovieProvider>
+  );
+}
+
+export default App;
