@@ -1,6 +1,6 @@
 import './css/App.css'
-import Home from "./Pages/Home.jsx"
-import Favorites from "./Pages/Favorites.jsx"
+import Home from "./pages/Home.jsx"
+import Favorites from "./pages/Favorites.jsx"
 import { Routes, Route } from "react-router-dom"
 import { MovieProvider } from "./contexts/MovieContext"
 import NavBar from "./components/NavBar.jsx"
